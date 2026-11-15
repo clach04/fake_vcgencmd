@@ -3,7 +3,9 @@
 Shell script vcgencmd partial clone to allow Raspberry Pi tools/scripts to run
 unmodified on SBCs. Works with Armbian (and probably works with x86 too).
 
-Works with Android app https://github.com/eidottermihi/rpicheck
+Works with Android app
+  * https://github.com/woheller69/raspiCheckLight
+  * https://github.com/eidottermihi/rpicheck
 
 Some Armbian [builds](https://github.com/armbian/build/tree/main/config/boards)
 already include this script. However, the script can be used as-is on many
